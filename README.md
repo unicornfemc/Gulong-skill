@@ -64,12 +64,8 @@ Gulong-skill/
 
 ---
 
-### 创建者 | Created by
-
-- [女娲·Skill造人术](https://github.com/alchaincyf/nuwa-skill)
-- 花叔 [@AlchainHust](https://x.com/AlchainHust)
-
----
 
 *本 Skill 由女娲生成，遵循女娲流程质量标准。*
 *This skill is generated following Nuwa's quality standards.*
+
+##创建者为unicornfemc##
